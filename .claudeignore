@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Cache (regenerable)
+cache/
+
+# IDE
+.idea/
+.vscode/
